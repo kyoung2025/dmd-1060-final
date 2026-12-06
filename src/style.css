@@ -67,7 +67,6 @@ main{
 }
 
 #gameStartDiv{
-  /* border: 2px solid tomato; */
   background-image: url('/assets/cover-art1.png');
   background-repeat: no-repeat;
   background-size: 900px;

@@ -67,7 +67,7 @@ class GameScene extends Phaser.Scene{
     this.fallMusic = this.sound.add("fall")
     this.portalMusic = this.sound.add("portal")
     this.bgMusic = this.sound.add("bgMusic")
-    // this.bgMusic.play()
+    this.bgMusic.play()
     
     // TILED MAP
     const map = this.make.tilemap({ key: 'map' });
@@ -401,7 +401,7 @@ gameStartBtn.addEventListener("click", ()=> {
   gameStartDiv.style.display = "none"
 
   game.registry.set("gameStartTime", Date.now());
-  game.registry.set("totalGameTime", 300000);
+  game.registry.set("totalGameTime", 150000);
 
   game.registry.set("points", 0);
 
