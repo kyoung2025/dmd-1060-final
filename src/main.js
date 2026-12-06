@@ -43,16 +43,16 @@ class GameScene extends Phaser.Scene{
   preload(){
     this.load.image("bg", "assets/sky-bg1.png");
     this.load.image("sunny", "assets/sunny.png");
-    this.load.image("tomato", "/assets/tomato.png");
+    this.load.image("tomato", "assets/tomato.png");
     this.load.image("particles", "/assets/particles.png");
-    this.load.audio("pop", "/assets/pop.mp3");
-    this.load.audio("fall", "/assets/fall-sfx.mp3")
-    this.load.audio("portal", "/assets/portal.mp3")
-    this.load.audio("bgMusic", "/assets/bgMusic.mp3");
+    this.load.audio("pop", "assets/pop.mp3");
+    this.load.audio("fall", "assets/fall-sfx.mp3")
+    this.load.audio("portal", "assets/portal.mp3")
+    this.load.audio("bgMusic", "assets/bgMusic.mp3");
 
     this.load.tilemapTiledJSON('map', 'assets/map3.tmj');
     this.load.image('tileset-image', 'assets/grass-tiles5.png');
-    this.load.spritesheet("sheet", "/assets/sunny-walk.png", {
+    this.load.spritesheet("sheet", "assets/sunny-walk.png", {
       frameWidth: 16,
       frameHeight: 32,
     });
